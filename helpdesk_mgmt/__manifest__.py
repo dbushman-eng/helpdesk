@@ -4,7 +4,7 @@
     "name": "Helpdesk Management",
     "summary": """
         Helpdesk""",
-    "version": "18.0.1.16.5",
+    "version": "19.0.1.16.5",
     "license": "AGPL-3",
     "category": "After-Sales",
     "author": "AdaptiveCity, "
